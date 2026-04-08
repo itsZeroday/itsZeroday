@@ -1,4 +1,4 @@
-<h1 align="center">Marcus “itsZeroday” Clarahan</h1>
+<h1 align="center">Marcus Clarahan</h1>
 <h3 align="center">Howdy! 👋</h3>
 
 My name is Marcus or “itsZeroday”. I am a hard-working individual who takes pride in my work and strives to deliver quality results. With a diverse skill set, I am not afraid to take on new challenges and I’m constantly expanding my knowledge. I have a knack for quickly grasping new concepts and adapting to different situations. I’m a patient and understanding individual, bot has an employee and as a leader amongst my peers.
