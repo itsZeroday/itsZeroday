@@ -6,19 +6,19 @@
 </p>
 
 Technical professional with five years of enterprise IT experience and a strong background in Linux and Windows systems administration, infrastructure management, automation, and software development. Experienced in enterprise endpoint management, directory services, network troubleshooting, system monitoring, and technical leadership. Proven ability to develop custom applications, automate administrative workflows, maintain system reliability, and resolve complex technical issues.
-<h1 align="center">Technical Skills </h1>
-| Category | Skills |
-| --- | --- |
-| Programming | Rust, Python, TypeScript, JavaScript |
-| Scripting & Automation | Bash, PowerShell |
-| Systems Administration | Linux, Windows, Windows Server, Active Directory, Adaxes |
-| Virtualization & Containers | Proxmox VE, KVM, LXC, Docker |
-| Enterprise IT | Microsoft 365, SharePoint, ManageEngine Endpoint Central, MDM |
-| Networking & Infrastructure | TCP/IP, DNS, Nginx, Caddy, Cloudflare Tunnels |
-| Monitoring & ITSM | ManageEngine OpManager, Freshservice |
-| Software Development | Electron, Node.js, Tauri, React, HTML, CSS, REST APIs |
-| Databases & Development Tools | MongoDB, MariaDB, Git, Cargo, npm |
-| Technical Leadership | Team Management, Documentation, SOP Development, Employee Onboarding |
+<h1 align="center">Technical Skills</h1>
+
+- **Programming:** Rust, Python, TypeScript, JavaScript
+- **Scripting & Automation:** Bash, PowerShell
+- **Systems Administration:** Linux, Windows, Windows Server, Active Directory, Adaxes
+- **Virtualization & Containers:** Proxmox VE, KVM, LXC, Docker
+- **Enterprise IT:** Microsoft 365, SharePoint, ManageEngine Endpoint Central, MDM
+- **Networking & Infrastructure:** TCP/IP, DNS, Nginx, Caddy, Cloudflare Tunnels
+- **Monitoring & ITSM:** ManageEngine OpManager, Freshservice
+- **Software Development:** Electron, Node.js, Tauri, React, HTML, CSS, REST APIs
+- **Databases:** MongoDB, MariaDB
+- **Development Tools:** Git, Cargo, npm, VS Code
+- **Technical Leadership:** Team Management, Technical Documentation, SOP Development, Employee Onboarding
 
 <h1 align="center">Work Experience</h1>
 
