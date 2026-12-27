@@ -1,7 +1,7 @@
 <h1 align="center">Marcus Clarahan</h1>
 <p align="center">
   <a href="https://itszero.day">Portfolio</a> |
-  <a href="https://zerohex.itszero.day">Zerohex</a>
+  <a href="https://zerohex.itszero.day">Zerohex</a> |
   <a href="https://www.linkedin.com/in/itszeroday/">LinkedIn</a>
 </p>
 
