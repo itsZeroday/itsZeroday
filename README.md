@@ -56,4 +56,11 @@ Hardware & Web Projects
     Assembled custom 3D printing and electronics projects requiring electrical integration and iterative troubleshooting.
     Built web applications using HTML, JavaScript, CSS, and MongoDB.
 
-
+Zerohex Journal
+```
+Built a full world building journal & map maker within Electron, using Node & TypeScript.
+```
+ZeroGB
+```
+Built a full feature Gameboy Color emulator in Rust, exploring hexadecimal, system code, and accessing byte-level memory access from a cartridge.
+```
