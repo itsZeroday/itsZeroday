@@ -4,8 +4,7 @@ Technical professional with 5 years of enterprise support experience and extensi
 
 NEBCO, Inc.
 Technical Support Specialist
-05/2026 - Present
-    Developed and deployed a centralized IT operations dashboard integrating Freshservice, OpManager, and Microsoft 365 data across 47 company locations, improving visibility into     outstanding work and infrastructure alerts.
+05/2026 - Present    Developed and deployed a centralized IT operations dashboard integrating Freshservice, OpManager, and Microsoft 365 data across 47 company locations, improving visibility into     outstanding work and infrastructure alerts.
     Configure, deploy, and maintain Windows endpoints using ManageEngine Endpoint Central, including OS deployment, software distribution, device configuration, and troubleshooting.
     Investigate complex endpoint provisioning failures involving drivers, software installation, management agents, and network connectivity.
     Diagnose Windows domain authentication, Active Directory domain trust and computer secure-channel issues, DNS resolution, and network communication issues across enterprise endpoints.
